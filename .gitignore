@@ -1,0 +1,15 @@
+# Docker / MySQL
+mysql_lib/
+
+# PHP / CodeIgniter
+vendor/
+writable/logs/
+writable/cache/
+writable/session/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
