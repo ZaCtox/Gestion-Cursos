@@ -1,0 +1,68 @@
+CRITICAL - 2024-11-24 16:16:26 --> Error: Class "App\Models\ProductoModel" not found
+[Method: GET, Route: productos]
+in APPPATH/Controllers/Productos.php on line 10.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Productos->index()
+ 2 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2024-11-24 16:37:08 --> Error: Call to a member function isValid() on null
+[Method: POST, Route: producto/guardar]
+in APPPATH/Controllers/ProductoController.php on line 31.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductoController->guardar()
+ 2 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2024-11-24 17:00:28 --> Error: Call to a member function isValid() on null
+[Method: POST, Route: producto/actualizar]
+in APPPATH/Controllers/ProductoController.php on line 71.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductoController->actualizar()
+ 2 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2024-11-24 17:01:14 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: producto/editar/11]
+in APPPATH/Views/productos/editar.php on line 4.
+ 1 APPPATH/Views/productos/editar.php(4): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(234): include('/var/www/html/app/Views/productos/editar.php')
+ 3 SYSTEMPATH/View/View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1171): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/ProductoController.php(60): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductoController->editar()
+ 7 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2024-11-24 17:01:31 --> Error: Call to a member function isValid() on null
+[Method: POST, Route: producto/actualizar]
+in APPPATH/Controllers/ProductoController.php on line 71.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductoController->actualizar()
+ 2 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2024-11-24 17:02:41 --> Error: Call to a member function isValid() on null
+[Method: POST, Route: producto/actualizar]
+in APPPATH/Controllers/ProductoController.php on line 71.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductoController->actualizar()
+ 2 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2024-11-24 17:14:59 --> Error: Call to a member function isValid() on null
+[Method: POST, Route: producto/actualizar]
+in APPPATH/Controllers/ProductoController.php on line 79.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\ProductoController->actualizar()
+ 2 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()

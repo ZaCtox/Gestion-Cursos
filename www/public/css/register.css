@@ -1,0 +1,87 @@
+/* Fondo de la página */
+body {
+    background: linear-gradient(135deg, #ffa60091, #FFD700);
+    font-family: 'Roboto', sans-serif;
+    color: #333333;
+}
+
+/* Contenedor del formulario */
+#registerUser {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+    max-width: 400px;
+}
+
+/* Encabezado principal */
+h2 {
+    color: #FF4500;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Botón principal */
+.btn-success {
+    background-color: #FF4500;
+    border-color: #FF4500;
+    font-weight: bold;
+}
+
+.btn-success:hover {
+    background-color: #FF6347;
+    border-color: #FF6347;
+}
+
+/* Etiquetas de los campos */
+.form-label {
+    font-weight: bold;
+    color: #FF4500;
+}
+
+/* Estilo de alertas */
+.alert {
+    background-color: #FFD700;
+    color: #333333;
+    font-weight: bold;
+    text-align: center;
+    border: 1px solid #FF4500;
+    border-radius: 5px;
+}
+
+/* Enlaces personalizados */
+.link-orange {
+    color: #FF4500;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link-orange:hover {
+    color: #FF6347;
+    text-decoration: underline;
+}
+
+/* Campos de entrada */
+input.form-control {
+    border: 2px solid #FFD700;
+    border-radius: 5px;
+}
+
+input.form-control:focus {
+    border-color: #FF4500;
+    box-shadow: 0px 0px 5px #FF4500;
+    outline: none;
+}
+
+/* Ajustes generales */
+.text-center {
+    color: #333333;
+}
+
+p a {
+    color: #FF4500;
+}
+
+p a:hover {
+    color: #FF6347;
+}

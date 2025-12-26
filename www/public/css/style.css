@@ -1,0 +1,227 @@
+/* Estilo global del cuerpo */
+body {
+    margin: 0;
+    padding: 0;
+    background: url('../img/imagen.jpg') no-repeat center center fixed; /* Ajusta la ruta de tu imagen */
+    background-size: cover; /* Hace que la imagen de fondo cubra toda la pantalla */
+    font-family: 'Arial', sans-serif; /* Fuente predeterminada */
+    display: flex; /* Activa Flexbox */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    height: 100vh; /* Ocupa toda la altura visible */
+}
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.9); /* Fondo translúcido */
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 10;
+    transition: top 0.3s ease; /* Suaviza el movimiento al ocultarse o mostrarse */
+}
+
+
+.header a {
+    color: #333;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.header a:hover {
+    text-decoration: underline;
+}
+
+/* Rectángulo principal */
+.rectangulo {
+    width: 400px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.rectangulo h2 {
+    margin-bottom: 20px;
+    color: #000000ad;
+}
+
+.rectangulo form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.rectangulo input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.rectangulo button {
+    padding: 10px;
+    background-color: #ff7dd88a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.rectangulo button:hover {
+    background-color: #ff1b5f;
+}
+
+
+.container {
+    max-width: 800px;
+    margin-top: 100px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #4caf50;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 56.25%; /* Relación de aspecto 16:9 */
+    background: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.video-container .placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #888;
+    font-size: 1.5rem;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: background 0.3s ease;
+}
+
+.btn-success {
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #388e3c;
+}
+
+.btn-block {
+    display: block; /* Asegura que ocupe todo el ancho */
+    width: 100%; /* Ocupa el 100% del contenedor */
+    text-align: center; /* Centra el texto */
+    margin-top: 10px; /* Añade un margen superior para separación */
+    padding: 10px; /* Ajusta el tamaño del botón */
+    background-color: #007bff; /* Color del botón */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-block:hover {
+    background-color: #0056b3; /* Cambia el color al pasar el cursor */
+}
+
+.rectangulo a.btn-complete {
+    display: inline-block; /* Asegura un buen comportamiento del enlace */
+    margin-top: 15px; /* Añade espacio superior */
+    padding: 10px 20px; /* Espaciado interno del enlace */
+    background-color: gray; /* Color del botón/enlace */
+    color: white; /* Color del texto */
+    text-decoration: none; /* Sin subrayado */
+    border-radius: 5px; /* Bordes redondeados */
+    font-size: 16px; /* Tamaño del texto */
+    transition: background-color 0.3s ease; /* Suavizado al pasar el cursor */
+    text-align: center; /* Centrado del texto */
+}
+
+.rectangulo a.btn-complete:hover {
+    background-color: #616161ad; /* Color más oscuro al pasar el mouse */
+}
+
+#cursos {
+    background-color: rgba(128, 128, 128, 0.5); /* Fondo gris claro con opacidad */
+    padding: 40px;
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombras suaves */
+    width: 100%; /* Asegura que ocupe todo el ancho disponible */
+    max-width: 1200px; /* Limita el ancho máximo */
+    margin: 20px auto; /* Centra la sección */
+}
+
+.curso {
+    background: rgba(255, 255, 255, 0.9); /* Fondo blanco para cada curso */
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombras suaves */
+}
+
+.curso h3 {
+    font-size: 1.5em;
+    color: #333;
+}
+
+.curso p {
+    font-size: 1.1em;
+    color: #555;
+}
+
+/* Estilo para los botones de administración */
+.btn-admin {
+    padding: 10px;
+    background-color: #ff7dd88a; /* El mismo fondo que el botón .rectangulo */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-admin:hover {
+    background-color: #ff1b5f; /* Cambio de color al pasar el cursor */
+}

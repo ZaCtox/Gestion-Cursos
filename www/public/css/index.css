@@ -1,0 +1,207 @@
+/* Ordenar las clases y separarlas por pagina  */
+
+.custom-img {
+    width: 250px;
+    height: auto;
+    margin-bottom: 1em;
+}
+
+.card {
+    width: 18em;
+    height: auto;
+    margin-left: 1em;
+    margin-bottom: 1em;
+    border-color: orange;
+    border-width: 0.2em;
+}
+
+.card img {
+    padding-top: 0.5em;
+}
+
+.carousel-item img {
+    height: 600px;
+    border-radius: 2%;
+    object-fit: cover;
+}
+
+.carousel-caption.custom-caption h5 {
+    color: orange;
+    background-color: black;
+    display: inline-block;
+    padding: 2px 5px;
+}
+
+.carousel-caption.custom-caption {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.carousel-caption.custom-caption p {
+    color: orange;
+    text-decoration: dashed;
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo semitransparente */
+    padding: 5px 10px;
+    border-radius: 60px;
+    box-sizing: content-box;
+    font-weight: bold; /* Engrosar la letra */
+    margin-top: 10px; /* Añadir espacio entre el botón y el texto */
+}
+
+footer h4, footer p {
+    color: orange;
+}
+
+footer .redes i {
+    font-size: 2.3em;
+    font-weight: 100;
+}
+
+footer{
+    margin-top: 9.5em;
+}
+
+#carrito-count{
+    position: absolute; 
+    right:2em;
+}
+
+.navbar-brand {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: fill;
+    border-radius: 5%;
+}
+
+.card-text li {
+    margin-bottom: 2%;
+}
+
+.añadir-carrito {
+    cursor: pointer;
+}
+
+/* Ajustes para pantallas pequeñas */
+.carousel-caption.custom-caption p {
+    font-size: 1rem; /* Ajusta el tamaño del texto */
+}
+
+.carousel-caption.custom-caption .btn {
+    margin-top: 1rem;
+}
+
+
+@media (width < 990px){
+    
+    #carrito-count {
+        position: relative;
+        left: 0%;
+    }
+
+     a{
+        text-decoration: none;
+    }
+}
+
+
+@media (width < 768px) {
+    .carousel-item img {
+        height: 400px; /* Ajusta la altura para pantallas medianas */
+    }
+
+    .carousel-caption.custom-caption p {
+        font-size: 0.9rem; /* Ajusta el tamaño del texto para pantallas medianas */
+    }
+
+    .carousel-caption.custom-caption .btn {
+        font-size: 0.9rem; /* Ajusta el tamaño del botón para pantallas medianas */
+        padding: 0.5rem 1rem;
+    }
+}
+
+@media (width < 576px) {
+    .carousel-item img {
+        height: 300px; /* Ajusta la altura para pantallas pequeñas */
+    }
+
+    .carousel-caption.custom-caption p {
+        font-size: 0.8rem; /* Ajusta el tamaño del texto para pantallas pequeñas */
+    }
+
+    .carousel-caption.custom-caption .btn {
+        font-size: 0.8rem; /* Ajusta el tamaño del botón para pantallas pequeñas */
+        padding: 0.5rem 1rem;
+    }
+}
+
+h2, p {
+    font-family: 'Sans-serif'; /* Cambiar tipo de letra */
+}
+
+.text-justify{
+    text-align: justify;
+    padding: 1em;
+}
+
+.img-fluid{
+    border-radius: 5%;
+}
+
+.decrement, .increment {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+.cantidad-input {
+    width: 60px;
+    text-align: center;
+}
+
+.cantidad-input:disabled {
+    background-color: #f0f0f0;
+}
+
+
+
+.table th, .table td {
+    vertical-align: middle;
+}
+
+.table td {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+.btn-group .btn {
+    margin-left: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.table-responsive {
+    max-height: 400px;
+    overflow-y: auto;
+}
